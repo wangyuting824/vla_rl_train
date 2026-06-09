@@ -1,0 +1,11 @@
+data:
+  raw_json: "data/raw_data.json"  # 指向你刚才生成的包含 252 条数据的 json
+
+training:
+  reward:
+    batch_size: 4      # 建议先设置小一点(4或8)防止显存溢出
+    lr: 0.00001        # 学习率 1e-5
+    epochs: 10         # 先跑 10 轮
+
+models:
+  reward_model_path: "checkpoints/reward_model_best.pth"

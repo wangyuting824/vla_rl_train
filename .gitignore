@@ -1,0 +1,52 @@
+# 忽略数据文件夹
+vla_rl_train/data/
+vla_rl_train/training/checkpoints_vla_v5/
+vla_rl_train/models/
+
+# 忽略所有压缩包
+*.zip
+*.tar
+
+# 忽略实验结果与缓存
+*_experiments/
+test_results_*/
+texture_*/
+server_inputs_*/
+sd_repaired_outputs*/
+
+# 忽略常用的库与隐藏文件
+dinov2_repo/
+segment-anything/
+GroundingDINO/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# 忽略数据和模型
+data/
+models/
+training/checkpoints_*/
+__pycache__/
+*.log
+*.zip
+*.tar
+# 忽略所有极其庞大的模型权重与缓存文件
+*.pth
+*.pt
+*.safetensors
+*.bin
+*.npz
+
+# 忽略海量的生成图片与实验数据文件夹
+training/libero_texture_dataset/
+training/preference_samples/
+training/quarantine_visuals/
+training/vis_results*/
+training/*_checkpoints/
+training/saves/
+training/*.png
+
+# 忽略第三方沉重框架与全局存档
+LLaMA-Factory/
+checkpoints/
+saves/
+training/libero_10_texture_results/
